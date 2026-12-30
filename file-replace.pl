@@ -1,4 +1,4 @@
-#!/usr/bin/perl
+#!/sw/perl/bin/perl
 
 # parse the arguments:
 # file-replace [options] [--] filename[s]|dir[s]

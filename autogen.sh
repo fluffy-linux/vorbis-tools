@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # Run this to set up the build system: configure, makefiles, etc.
 set -e
 
